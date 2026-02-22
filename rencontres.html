@@ -1,0 +1,245 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body>
+
+  <!-- Wrapper unique avec l'image de fond -->
+  <div class="bg-[url(/image/free-event-listing-sites.jpg)] bg-no-repeat bg-cover min-h-96 shadow-var relative">
+
+    <!-- Overlay blanc flou sur tout le haut -->
+    <div class="absolute inset-0 bg-white/40 backdrop-blur-sm pointer-events-none z-0"></div>
+
+    <header class="relative z-10">
+      <nav class="py-4 px-4 sm:px-8 md:px-16 lg:px-32">
+        <a href="#">
+          <div>
+            <img class="w-20 h-20 sm:w-28 sm:h-28 md:w-32 md:h-32" src="image/logo-new.png" alt="">
+          </div>
+        </a>
+      </nav>
+    </header>
+
+    <!-- SECTION principale -->
+    <section class="">
+      <div class="absolute inset-0"></div>
+      <div class="relative z-10 block justify-center items-start max-w-7xl mx-auto px-4 sm:px-6 md:px-8 pb-10 pt-3">
+
+        <!-- Titre -->
+        <h1 class="text-xl sm:text-2xl md:text-3xl lg:text-4xl text-black uppercase font-bold text-center leading-tight px-2">
+          REUNION DE PRESENTATION – LOGISTIQUE
+        </h1>
+
+        <!-- Formulaire flottant -->
+        <div class="bg-white rounded-2xl shadow-2xl p-4 sm:p-6 w-full max-w-3xl mx-auto mt-8 sm:mt-16 md:mt-24 lg:mt-40 mb-0 sm:-mb-16 md:-mb-24 lg:-mb-32 z-20 relative">
+
+          <form action="" class="flex flex-col gap-3 py-3">
+
+            <input type="text" placeholder="Nom en majuscule"
+              class="border border-gray-300 rounded-lg px-4 py-2.5 text-sm text-gray-700 placeholder-gray-400 focus:outline-none focus:border-blue-500 transition-colors">
+
+            <input type="text" placeholder="Prénom en majuscule"
+              class="border border-gray-300 rounded-lg px-4 py-2.5 text-sm text-gray-700 placeholder-gray-400 focus:outline-none focus:border-blue-500 transition-colors">
+
+            <select id="pays"
+              class="border border-gray-300 rounded-lg px-4 py-2.5 text-sm text-gray-700 focus:outline-none focus:border-blue-500 transition-colors">
+              <option value="">🌍 Sélectionner un pays</option>
+              <option value="Afghanistan">🇦🇫 Afghanistan</option>
+              <option value="Afrique du Sud">🇿🇦 Afrique du Sud</option>
+              <option value="Algérie">🇩🇿 Algérie</option>
+              <option value="Allemagne">🇩🇪 Allemagne</option>
+              <option value="Angola">🇦🇴 Angola</option>
+              <option value="Argentine">🇦🇷 Argentine</option>
+              <option value="Australie">🇦🇺 Australie</option>
+              <option value="Belgique">🇧🇪 Belgique</option>
+              <option value="Bénin">🇧🇯 Bénin</option>
+              <option value="Brésil">🇧🇷 Brésil</option>
+              <option value="Burkina Faso">🇧🇫 Burkina Faso</option>
+              <option value="Cameroun">🇨🇲 Cameroun</option>
+              <option value="Canada">🇨🇦 Canada</option>
+              <option value="Centrafrique">🇨🇫 Centrafrique</option>
+              <option value="Chine">🇨🇳 Chine</option>
+              <option value="Colombie">🇨🇴 Colombie</option>
+              <option value="Congo">🇨🇬 Congo</option>
+              <option value="Côte d'Ivoire">🇨🇮 Côte d'Ivoire</option>
+              <option value="Danemark">🇩🇰 Danemark</option>
+              <option value="Égypte">🇪🇬 Égypte</option>
+              <option value="Émirats arabes unis">🇦🇪 Émirats arabes unis</option>
+              <option value="Espagne">🇪🇸 Espagne</option>
+              <option value="États-Unis">🇺🇸 États-Unis</option>
+              <option value="Éthiopie">🇪🇹 Éthiopie</option>
+              <option value="France">🇫🇷 France</option>
+              <option value="Gabon">🇬🇦 Gabon</option>
+              <option value="Ghana">🇬🇭 Ghana</option>
+              <option value="Guinée">🇬🇳 Guinée</option>
+              <option value="Haïti">🇭🇹 Haïti</option>
+              <option value="Inde">🇮🇳 Inde</option>
+              <option value="Italie">🇮🇹 Italie</option>
+              <option value="Japon">🇯🇵 Japon</option>
+              <option value="Kenya">🇰🇪 Kenya</option>
+              <option value="Liban">🇱🇧 Liban</option>
+              <option value="Madagascar">🇲🇬 Madagascar</option>
+              <option value="Mali">🇲🇱 Mali</option>
+              <option value="Maroc">🇲🇦 Maroc</option>
+              <option value="Mexique">🇲🇽 Mexique</option>
+              <option value="Niger">🇳🇪 Niger</option>
+              <option value="Nigéria">🇳🇬 Nigéria</option>
+              <option value="Pays-Bas">🇳🇱 Pays-Bas</option>
+              <option value="Portugal">🇵🇹 Portugal</option>
+              <option value="Qatar">🇶🇦 Qatar</option>
+              <option value="Royaume-Uni">🇬🇧 Royaume-Uni</option>
+              <option value="Russie">🇷🇺 Russie</option>
+              <option value="Rwanda">🇷🇼 Rwanda</option>
+              <option value="Sénégal">🇸🇳 Sénégal</option>
+              <option value="Suisse">🇨🇭 Suisse</option>
+              <option value="Tanzanie">🇹🇿 Tanzanie</option>
+              <option value="Tchad">🇹🇩 Tchad</option>
+              <option value="Togo">🇹🇬 Togo</option>
+              <option value="Tunisie">🇹🇳 Tunisie</option>
+              <option value="Turquie">🇹🇷 Turquie</option>
+              <option value="Venezuela">🇻🇪 Venezuela</option>
+              <option value="Vietnam">🇻🇳 Vietnam</option>
+              <option value="Zambie">🇿🇲 Zambie</option>
+              <option value="Zimbabwe">🇿🇼 Zimbabwe</option>
+            </select>
+
+            <input type="email" placeholder="Votre adresse email"
+              class="border border-gray-300 rounded-lg px-4 py-2.5 text-sm text-gray-700 placeholder-gray-400 focus:outline-none focus:border-blue-500 transition-colors">
+
+            <div class="grid grid-cols-2 gap-3">
+              <input id="indicatif" type="text" placeholder="+225" readonly
+                class="border border-gray-200 bg-gray-100 rounded-lg px-4 py-2.5 text-sm text-gray-400 cursor-not-allowed">
+              <input type="tel" placeholder="Mobile : 00-00-00-00"
+                class="border border-gray-300 rounded-lg px-4 py-2.5 text-sm text-gray-700 placeholder-gray-400 focus:outline-none focus:border-blue-500 transition-colors">
+            </div>
+
+            <input type="tel" placeholder="Confirmer le mobile : 00-00-00-00"
+              class="border border-gray-300 rounded-lg px-4 py-2.5 text-sm text-gray-700 placeholder-gray-400 focus:outline-none focus:border-blue-500 transition-colors">
+
+            <button type="submit"
+              class="w-full bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white font-bold py-3 px-4 rounded-lg text-xs uppercase tracking-wider transition-colors duration-300 cursor-pointer mt-1 leading-snug">
+              ✅ VALIDER MON INSCRIPTION DE LA REUNION DE PRESENTATION
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+<!-- FOOTER -->
+<footer class="w-full bg-white text-black pt-16 sm:pt-24 md:pt-32 lg:pt-40 pb-12">
+  <div class="max-w-7xl mx-auto px-4 sm:px-8">
+
+    <div class="max-w-sm">
+    </div>
+
+    <!-- Copyright -->
+    <div class="border-t border-black mt-10 pt-6 text-center text-gray-500 text-xs">
+      <p class="text-black text-sm">L'équipe d'ISAE-ISM Paris Executive Education 📞 +225 07 14209291</p>
+      Copyright 2026 © Blearn
+    </div>
+  </div>
+</footer>
+
+<script>
+const paysData = {
+    'Afrique du Sud': { indicatif: '+27', centre: 'UC', centre_regional: 'Prétoria' },
+    'Algérie': { indicatif: '+213', centre: 'UM', centre_regional: 'Alger' },
+    'Angola': { indicatif: '+244', centre: 'UC', centre_regional: 'Luanda' },
+    'Bénin': { indicatif: '+229', centre: 'UB', centre_regional: 'Cotonou' },
+    'Burkina Faso': { indicatif: '+226', centre: 'UB', centre_regional: 'Ouagadougou' },
+    'Cameroun': { indicatif: '+237', centre: 'UC', centre_regional: 'Yaoundé' },
+    'Canada': { indicatif: '+1', centre: 'UA', centre_regional: 'Ottawa' },
+    'Centrafrique': { indicatif: '+236', centre: 'UC', centre_regional: 'Bangui' },
+    'Chine': { indicatif: '+86', centre: 'UI', centre_regional: 'Pékin' },
+    'Colombie': { indicatif: '+57', centre: 'UA', centre_regional: 'Bogota' },
+    'Congo': { indicatif: '+242', centre: 'UC', centre_regional: 'Brazzaville' },
+    'Côte d\'Ivoire': { indicatif: '+225', centre: 'UB', centre_regional: 'Abidjan' },
+    'Danemark': { indicatif: '+45', centre: 'UE', centre_regional: 'Copenhague' },
+    'Égypte': { indicatif: '+20', centre: 'UM', centre_regional: 'Égypte' },
+    'Émirats arabes unis': { indicatif: '+971', centre: 'UM', centre_regional: 'Abou Dabi' },
+    'Espagne': { indicatif: '+34', centre: 'UE', centre_regional: 'Madrid' },
+    'États-Unis': { indicatif: '+1', centre: 'UA', centre_regional: 'Washington' },
+    'Éthiopie': { indicatif: '+251', centre: 'UC', centre_regional: 'Addis Abeba' },
+    'France': { indicatif: '+33', centre: 'UE', centre_regional: 'Paris' },
+    'Gabon': { indicatif: '+241', centre: 'UC', centre_regional: 'Libreville' },
+    'Ghana': { indicatif: '+233', centre: 'UB', centre_regional: 'Accra' },
+    'Guinée': { indicatif: '+224', centre: 'UB', centre_regional: 'Conakry' },
+    'Haïti': { indicatif: '+509', centre: 'UA', centre_regional: 'Port-au-Prince' },
+    'Inde': { indicatif: '+91', centre: 'UI', centre_regional: 'New Delhi' },
+    'Italie': { indicatif: '+39', centre: 'UE', centre_regional: 'Rome' },
+    'Japon': { indicatif: '+81', centre: 'UI', centre_regional: 'Tokyo' },
+    'Kenya': { indicatif: '+254', centre: 'UC', centre_regional: 'Nairobi' },
+    'Liban': { indicatif: '+961', centre: 'UM', centre_regional: 'Liban' },
+    'Madagascar': { indicatif: '+261', centre: 'UC', centre_regional: 'Antananarivo' },
+    'Mali': { indicatif: '+223', centre: 'UB', centre_regional: 'Bamako' },
+    'Maroc': { indicatif: '+212', centre: 'UM', centre_regional: 'Maroc' },
+    'Mexique': { indicatif: '+52', centre: 'UA', centre_regional: 'Mexico' },
+    'Niger': { indicatif: '+227', centre: 'UB', centre_regional: 'Niamey' },
+    'Nigéria': { indicatif: '+234', centre: 'UB', centre_regional: 'Abuja' },
+    'Pays-Bas': { indicatif: '+31', centre: 'UE', centre_regional: 'Amsterdam' },
+    'Portugal': { indicatif: '+351', centre: 'UE', centre_regional: 'Lisbonne' },
+    'Qatar': { indicatif: '+974', centre: 'UM', centre_regional: 'Doha' },
+    'Royaume-Uni': { indicatif: '+44', centre: 'UE', centre_regional: 'Londres' },
+    'Russie': { indicatif: '+7', centre: 'UE', centre_regional: 'Moscou' },
+    'Rwanda': { indicatif: '+250', centre: 'UC', centre_regional: 'Kigali' },
+    'Sénégal': { indicatif: '+221', centre: 'UB', centre_regional: 'Dakar' },
+    'Suisse': { indicatif: '+41', centre: 'UE', centre_regional: 'Berne' },
+    'Tanzanie': { indicatif: '+255', centre: 'UC', centre_regional: 'Dodoma' },
+    'Tchad': { indicatif: '+235', centre: 'UC', centre_regional: 'Ndjamena' },
+    'Togo': { indicatif: '+228', centre: 'UB', centre_regional: 'Lomé' },
+    'Tunisie': { indicatif: '+216', centre: 'UM', centre_regional: 'Tunisie' },
+    'Turquie': { indicatif: '+90', centre: 'UM', centre_regional: 'Ankara' },
+    'Venezuela': { indicatif: '+58', centre: 'UA', centre_regional: 'Caracas' },
+    'Vietnam': { indicatif: '+84', centre: 'UI', centre_regional: 'Hanoï' },
+    'Zambie': { indicatif: '+260', centre: 'UC', centre_regional: 'Lusaka' },
+    'Zimbabwe': { indicatif: '+263', centre: 'UC', centre_regional: 'Hararé' },
+    'Afghanistan': { indicatif: '+93', centre: 'UI', centre_regional: 'Kaboul' },
+    'Allemagne': { indicatif: '+49', centre: 'UE', centre_regional: 'Berlin' },
+    'Argentine': { indicatif: '+54', centre: 'UA', centre_regional: 'Buenos Aires' },
+    'Australie': { indicatif: '+61', centre: 'UI', centre_regional: 'Canberra' },
+    'Belgique': { indicatif: '+32', centre: 'UE', centre_regional: 'Bruxelles' },
+    'Brésil': { indicatif: '+55', centre: 'UA', centre_regional: 'Brasilia' },
+};
+
+document.addEventListener('DOMContentLoaded', function() {
+    const paysSelect = document.getElementById('pays');
+    const indicatifInput = document.getElementById('indicatif');
+    const centreInput = document.getElementById('centre');
+    const centreSeminaireInput = document.getElementById('centre_seminaire');
+    const prefixContact = document.getElementById('prefix-contact');
+    const prefixContactConfirm = document.getElementById('prefix-contact-confirm');
+
+    if (paysSelect) {
+        const ancienPays = paysSelect.value;
+        if (ancienPays && paysData[ancienPays]) {
+            const { indicatif, centre, centre_regional } = paysData[ancienPays];
+            updateIndicatifs(indicatif, centre, centre_regional);
+        }
+
+        paysSelect.addEventListener('change', function() {
+            const paysSelectionne = this.value;
+            if (paysData[paysSelectionne]) {
+                const { indicatif, centre, centre_regional } = paysData[paysSelectionne];
+                updateIndicatifs(indicatif, centre, centre_regional);
+            } else {
+                updateIndicatifs('', '', '');
+            }
+        });
+    }
+
+    function updateIndicatifs(indicatif, centre, centre_regional) {
+        if (indicatifInput) indicatifInput.value = indicatif;
+        if (centreInput) centreInput.value = centre;
+        if (centreSeminaireInput) centreSeminaireInput.value = centre_regional;
+        if (prefixContact) prefixContact.textContent = indicatif || '+';
+        if (prefixContactConfirm) prefixContactConfirm.textContent = indicatif || '+';
+    }
+});
+</script>
+</body>
+</html>
